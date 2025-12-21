@@ -1,0 +1,15 @@
+digest: eb3cbc76
+name: dataset
+profile: '{"num_rows": 6400, "num_elements": 70400}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "CreditScore", "required":
+  true}, {"type": "double", "name": "Age", "required": true}, {"type": "double", "name":
+  "Tenure", "required": true}, {"type": "double", "name": "Balance", "required": true},
+  {"type": "double", "name": "NumOfProducts", "required": true}, {"type": "double",
+  "name": "HasCrCard", "required": true}, {"type": "double", "name": "IsActiveMember",
+  "required": true}, {"type": "double", "name": "EstimatedSalary", "required": true},
+  {"type": "double", "name": "Geography_Germany", "required": true}, {"type": "double",
+  "name": "Geography_Spain", "required": true}, {"type": "double", "name": "Gender_Male",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "nasyrunadetiya", "mlflow.source.name": "./modelling.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "32d74c5e7e5767860a310b9010bad9e4867863b1"}}'
+source_type: code

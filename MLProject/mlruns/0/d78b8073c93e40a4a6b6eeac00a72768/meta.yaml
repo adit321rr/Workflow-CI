@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/nasyrunadetiya/Documents/Magang/ASAH/Submmition/submission/Workflow-CI/MLProject/mlruns/0/d78b8073c93e40a4a6b6eeac00a72768/artifacts
+end_time: 1766336265883
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d78b8073c93e40a4a6b6eeac00a72768
+run_name: calm-vole-121
+run_uuid: d78b8073c93e40a4a6b6eeac00a72768
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766336260702
+status: 3
+tags: []
+user_id: nasyrunadetiya

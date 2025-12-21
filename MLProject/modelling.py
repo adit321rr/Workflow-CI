@@ -10,7 +10,7 @@ mlflow.autolog()
 def train_model():
     print("Memulai Training Model di CI Pipeline...")
     try:
-        df = pd.read_csv('/Users/nasyrunadetiya/Documents/Magang/ASAH/Submmition/submission/Workflow-CI/MLProject/Churn_Modelling_preprocessing/train_processed.csv')
+        df = pd.read_csv('train_processed.csv')
     except FileNotFoundError:
         print("Error: File 'train_processed.csv' tidak ditemukan.")
         return
