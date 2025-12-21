@@ -1,0 +1,39 @@
+name: CI Pipeline Churn Prediction
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-train:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Set up Python 3.9
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+
+    - name: Install Dependencies
+      run: |
+        python3 -m pip install --upgrade pip
+        pip install mlflow==2.19.0 pandas scikit-learn numpy gunicorn
+
+    - name: Run MLflow Project
+      run: |
+        cd MLProject
+        python3 -m mlflow run . --no-conda
+
+    - name: Upload Artifacts
+      if: always() 
+      uses: actions/upload-artifact@v4
+      with:
+        name: trained-model-artifacts
+        path: MLProject/mlruns/
